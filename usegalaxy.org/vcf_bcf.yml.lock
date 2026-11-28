@@ -53,6 +53,7 @@ tools:
   revisions:
   - 17096387c0e6
   - d226a7327946
+  - e87a701d9452
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfleftalign
@@ -195,6 +196,7 @@ tools:
   - 4b796b58938b
   - 8aa9d9b14bcd
   - 9268b0ad92af
+  - a3e05c1e6c1f
   - aa998b9898b1
   - b74b8cbfc1f1
   - bdfdf5f6e950
@@ -250,6 +252,7 @@ tools:
   owner: iuc
   revisions:
   - 1da985043619
+  - 52e80e381c79
   - 8899a6d50699
   - 9f69e7d58d03
   - ae68ceb4cca3
@@ -581,6 +584,7 @@ tools:
 - name: bcftools_norm
   owner: iuc
   revisions:
+  - 1b9d272d667b
   - 1ca7418e46ee
   - 271965b55437
   - 5fa262ce95dd

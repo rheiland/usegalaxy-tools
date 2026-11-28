@@ -20,6 +20,7 @@ tools:
   - 88c240872a65
   - 8f9f06995f98
   - 9e3e80cc4ad4
+  - b7c5344b12de
   - d10bdad2fd17
   - e022dff952df
   tool_panel_section_id: assembly
@@ -101,6 +102,7 @@ tools:
   owner: iuc
   revisions:
   - 2dcd07f40204
+  - 691bdc4cc8f0
   - 80d1250bd5fd
   - 8b6d0d85252b
   - 8dee0218ac7d
@@ -269,6 +271,7 @@ tools:
   - 045c7c3d8e59
   - 0ee0c3089254
   - 170061c052ad
+  - 202ac9dc920f
   - 284a1cb82b61
   - 366a11d316a7
   - 3f7be05a1597
@@ -447,6 +450,7 @@ tools:
   owner: iuc
   revisions:
   - 3967889cda03
+  - 734fbbd94307
   - 8e66f695d859
   - f73ab5187eed
   tool_panel_section_id: assembly
@@ -523,6 +527,7 @@ tools:
   - 6cbca5661205
   - 7f71687c8146
   - 81fc1418fbfb
+  - 88926bef8e75
   - ade829d2ae3a
   - c20a07c9237b
   - cfeb5205eacc

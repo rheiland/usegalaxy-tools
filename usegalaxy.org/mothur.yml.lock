@@ -42,6 +42,7 @@ tools:
   - 583af69719db
   - ac151f3a8f94
   - ba2b321b6b64
+  - eed489dde742
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_biom_info
@@ -120,6 +121,7 @@ tools:
   - 8bca555fbcaf
   - ae1468c3e1fa
   - af2b5be87d4f
+  - b0c939ffedb0
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_summary_tax
@@ -169,6 +171,7 @@ tools:
   - 656ffc277a38
   - 7afd2d352e05
   - 86a40294e149
+  - cd1217df1941
   - d50fdfdc2a0c
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -180,6 +183,7 @@ tools:
   - 34e1fbd32a04
   - 67cb43432196
   - 893d9058d563
+  - dfd9c0f08c48
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_split_groups
@@ -387,6 +391,7 @@ tools:
   revisions:
   - 05183ee20cf8
   - 6532c3424bfe
+  - 6f8f53f7cb7b
   - 872dbea91d49
   - baba9fff9dba
   - d848e23e9343
@@ -417,6 +422,7 @@ tools:
   owner: iuc
   revisions:
   - 0a23bfe005be
+  - 2753b0cf67e7
   - 2b8dce0751e5
   - 482d26a40589
   - 644d8a3af62d
@@ -439,6 +445,7 @@ tools:
   - 46689a444f2b
   - 7474b222205d
   - 74d1b765843b
+  - 7b53214626db
   - b931ab1fb5da
   - ee26037477a1
   tool_panel_section_id: mothur
@@ -535,6 +542,7 @@ tools:
 - name: mothur_merge_taxsummary
   owner: iuc
   revisions:
+  - 1dac2f923ca7
   - 3a2ee62cb710
   - 41f056a2ca71
   - 733bfc5872b1
@@ -617,6 +625,7 @@ tools:
   - 678c90b43e17
   - 88be2167f369
   - b009f1b8e922
+  - fe5bc990f46a
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_make_group
@@ -652,6 +661,7 @@ tools:
   owner: iuc
   revisions:
   - 00dd059b77e5
+  - 119d48343c71
   - 4b72b6c43327
   - 4e9136c2c4c3
   - 7238968f58f7
@@ -877,6 +887,7 @@ tools:
   revisions:
   - 03af14e245fb
   - b1c35f71607f
+  - ccf561067548
   - cfeef38a433e
   - dd84e5f5eeaa
   - e4d70a26c19f
@@ -1155,6 +1166,7 @@ tools:
   revisions:
   - 29f963e785a0
   - 6e1047fa1a51
+  - b620d37a00f2
   - bfb14e1053a1
   - e1dd67d13282
   - e7a88b8551ff
@@ -1222,6 +1234,7 @@ tools:
   owner: iuc
   revisions:
   - 14a7c1eca23d
+  - 9adf04c81a19
   - ad0df6ad0499
   - b732e27030e8
   - cf1db89b0fda

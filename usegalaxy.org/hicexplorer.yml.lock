@@ -127,6 +127,7 @@ tools:
   - 4401ed529d2c
   - 87eb9c58cd19
   - a315574104c6
+  - bdf5f2a9128c
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicconvertformat
@@ -233,6 +234,7 @@ tools:
   revisions:
   - 1511a8ebe906
   - 1d9799f4b854
+  - 2e49393b7d35
   - 910c6a1c3a27
   - ed900cd4a0a9
   tool_panel_section_id: hicexplorer
@@ -344,6 +346,7 @@ tools:
   revisions:
   - 1de2276f633f
   - 27fe5cd1729c
+  - c7ee75442b80
   - df64cc4dfb4d
   - f36828ebdc54
   tool_panel_section_id: hicexplorer
