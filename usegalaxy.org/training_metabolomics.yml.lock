@@ -106,6 +106,7 @@ tools:
   owner: recetox
   revisions:
   - 25625114618e
+  - b0a739025b81
   - ef3cbcdf5f5d
   - f2c1d0bbb074
   tool_panel_section_id: metabolomics
@@ -126,6 +127,7 @@ tools:
   - 1a2aeb8137bf
   - 6fc9f6dbcef5
   - 821062fc5782
+  - 9c417575eb83
   - b77023c41c76
   - bf32ae95a06f
   tool_panel_section_id: metabolomics

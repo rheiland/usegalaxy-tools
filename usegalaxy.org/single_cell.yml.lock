@@ -79,6 +79,7 @@ tools:
   - a407e7f8bdc1
   - ab55fe8030b6
   - c9cb76cf8d6c
+  - cce57eeeaa54
   - d844935c906c
   - e639abb0de92
   - f3ad813a58a3
@@ -255,6 +256,7 @@ tools:
   - 2af7c5086a96
   - 2bfd55b87af3
   - 44b935f2271b
+  - 51e0736263e4
   - 72979cac22b2
   - e93b008c637a
   tool_panel_section_id: single_cell
@@ -497,6 +499,7 @@ tools:
   owner: iuc
   revisions:
   - 5c9b16bdbd5e
+  - 9e80ebd12099
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: retrieve_scxa
@@ -561,6 +564,7 @@ tools:
   owner: iuc
   revisions:
   - 29f5f25b9935
+  - 4f1baeda3aca
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: sinto_barcode
@@ -693,6 +697,7 @@ tools:
   owner: iuc
   revisions:
   - 51eb02d9b17a
+  - 6f9b445c3e13
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: seurat_create
