@@ -6,6 +6,7 @@ tools:
 - name: bcftools_consensus
   owner: iuc
   revisions:
+  - 1df5daae11ed
   - 8aa352093d73
   - 9a260f6fab93
   - d6dc477167f8
@@ -17,6 +18,7 @@ tools:
   - 672b6c02fbc7
   - 68d04cd5d35a
   - 7b4454382d39
+  - b303ce48d7d3
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_fixploidy
@@ -31,6 +33,7 @@ tools:
   owner: iuc
   revisions:
   - 68736d355615
+  - 6b6eaa54a4ff
   - cfd81f17580b
   - fec517907949
   tool_panel_section_id: vcf_bcf
@@ -119,6 +122,7 @@ tools:
   owner: iuc
   revisions:
   - 42345cc2c76e
+  - 62a46e731ea1
   - 776ad0b21536
   - bc5332d47b1c
   tool_panel_section_id: vcf_bcf
@@ -145,6 +149,7 @@ tools:
   - 582f8b13873d
   - 69ad30be1a8b
   - a12844ca467a
+  - daacf86ef5c5
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_fill_tags
@@ -167,6 +172,7 @@ tools:
   owner: iuc
   revisions:
   - 5b006286a458
+  - 8a617658cabe
   - d3286f971e89
   - e03f2f3ac3a9
   tool_panel_section_id: vcf_bcf
@@ -350,6 +356,7 @@ tools:
 - name: vcfrandomsample
   owner: devteam
   revisions:
+  - 14cf0e143a0b
   - 6257ee3b50d3
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
